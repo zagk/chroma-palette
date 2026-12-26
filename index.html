@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ko" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f3efe7" />
+    <title>CHROMA — 컬러 팔레트 스튜디오 & 이미지 색 추출</title>
+    <meta
+      name="description"
+      content="Three.js로 살아 움직이는 컬러 스튜디오. 61가지 큐레이션 팔레트를 탐색하고, 나만의 팔레트를 생성하고, 이미지에서 색을 추출해 보세요."
+    />
+    <meta
+      name="keywords"
+      content="컬러 팔레트, 색상 조합, 컬러 추출, 이미지 색 뽑기, 팔레트 생성기, color palette, Three.js, OKLCH"
+    />
+    <meta name="author" content="CHROMA" />
+    <link rel="canonical" href="https://zagk.github.io/chroma-palette/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="CHROMA" />
+    <meta property="og:locale" content="ko_KR" />
+    <meta property="og:title" content="CHROMA — 색을 갖고 play할 시간." />
+    <meta
+      property="og:description"
+      content="팔레트 탐색부터 이미지 색 추출까지, 색을 가지고 노는 가장 예쁜 방법."
+    />
+    <meta property="og:url" content="https://zagk.github.io/chroma-palette/" />
+    <meta property="og:image" content="https://zagk.github.io/chroma-palette/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="CHROMA — 색을 갖고 play할 시간." />
+    <meta
+      name="twitter:description"
+      content="팔레트 탐색부터 이미지 색 추출까지, 색을 가지고 노는 가장 예쁜 방법."
+    />
+    <meta name="twitter:image" content="https://zagk.github.io/chroma-palette/og-image.png" />
+
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="%BASE_URL%icons/apple-touch-icon.png" />
+
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('chroma:theme');
+          var theme =
+            saved === 'light' || saved === 'dark'
+              ? saved
+              : window.matchMedia('(prefers-color-scheme: dark)').matches
+                ? 'dark'
+                : 'light';
+          document.documentElement.dataset.theme = theme;
+          document.documentElement.style.colorScheme = theme;
+          var meta = document.querySelector('meta[name="theme-color"]');
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#0c0c0f' : '#f3efe7');
+        } catch (error) {
+          document.documentElement.dataset.theme = 'light';
+        }
+      })();
+    </script>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "CHROMA",
+        "url": "https://zagk.github.io/chroma-palette/",
+        "description": "Three.js 기반 인터랙티브 컬러 팔레트 스튜디오. 팔레트 탐색, 생성, 이미지 색 추출 기능을 제공합니다.",
+        "applicationCategory": "DesignApplication",
+        "operatingSystem": "Any",
+        "inLanguage": "ko-KR",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <div style="padding: 32px; font-family: sans-serif; text-align: center">
+        CHROMA를 사용하려면 JavaScript를 활성화해 주세요.
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

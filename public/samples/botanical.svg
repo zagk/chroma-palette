@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0A1D17"/>
+      <stop offset="0.55" stop-color="#143428"/>
+      <stop offset="1" stop-color="#0D241D"/>
+    </linearGradient>
+    <linearGradient id="leafDeep" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#0F3025"/>
+      <stop offset="1" stop-color="#2C6A52"/>
+    </linearGradient>
+    <linearGradient id="leafEmerald" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#1A513F"/>
+      <stop offset="0.55" stop-color="#347E61"/>
+      <stop offset="1" stop-color="#6CA98A"/>
+    </linearGradient>
+    <linearGradient id="leafSage" x1="0" y1="1" x2="0.9" y2="0">
+      <stop offset="0" stop-color="#3D7A60"/>
+      <stop offset="0.6" stop-color="#7FB095"/>
+      <stop offset="1" stop-color="#B8D6BA"/>
+    </linearGradient>
+    <linearGradient id="leafMint" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#5D9479"/>
+      <stop offset="1" stop-color="#B7D2B4"/>
+    </linearGradient>
+    <linearGradient id="moon" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FBF3DD"/>
+      <stop offset="1" stop-color="#E8D7B8"/>
+    </linearGradient>
+    <linearGradient id="petalPink" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#C77588"/>
+      <stop offset="0.6" stop-color="#E9A2A3"/>
+      <stop offset="1" stop-color="#F8CFC1"/>
+    </linearGradient>
+    <linearGradient id="petalRose" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#8E4868"/>
+      <stop offset="0.65" stop-color="#C98EA8"/>
+      <stop offset="1" stop-color="#EBC3CE"/>
+    </linearGradient>
+    <filter id="blurBig" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="46"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="11" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+
+  <!-- ambient light and cream moon -->
+  <circle cx="1230" cy="260" r="330" fill="#5E9B7E" opacity="0.16" filter="url(#blurBig)"/>
+  <circle cx="1230" cy="250" r="168" fill="url(#moon)" opacity="0.94"/>
+  <circle cx="1230" cy="250" r="210" fill="none" stroke="#E8D7B8" stroke-opacity="0.24" stroke-width="2" stroke-dasharray="3 13"/>
+
+  <!-- decorative ochre rings and dots -->
+  <g fill="none" stroke="#D9A05B" opacity="0.66">
+    <circle cx="372" cy="224" r="86" stroke-width="3"/>
+    <circle cx="372" cy="224" r="122" stroke-width="2" stroke-dasharray="2 12"/>
+  </g>
+  <g fill="#D9A05B" opacity="0.8">
+    <circle cx="1056" cy="132" r="9"/>
+    <circle cx="1470" cy="422" r="7"/>
+    <circle cx="500" cy="116" r="5"/>
+    <circle cx="862" cy="170" r="6"/>
+  </g>
+
+  <!-- big right leaf -->
+  <path d="M1640 1040 C 1608 800 1520 560 1276 396 C 1118 508 1092 740 1196 912 C 1276 1012 1436 1050 1640 1040 Z" fill="url(#leafDeep)"/>
+  <path d="M1640 1040 C 1500 842 1398 636 1278 400" fill="none" stroke="#9BC4AA" stroke-opacity="0.45" stroke-width="6" stroke-linecap="round"/>
+  <g fill="none" stroke="#9BC4AA" stroke-opacity="0.24" stroke-width="4" stroke-linecap="round">
+    <path d="M1500 872 C 1420 836 1320 842 1240 884"/>
+    <path d="M1452 786 C 1372 730 1290 734 1214 774"/>
+    <path d="M1414 690 C 1360 640 1310 622 1244 628"/>
+    <path d="M1552 934 C 1462 920 1384 938 1312 982"/>
+    <path d="M1382 588 C 1352 548 1326 522 1292 494"/>
+  </g>
+
+  <!-- tall centre leaf -->
+  <path d="M822 1040 C 760 848 668 628 536 430 C 760 458 908 634 946 858 C 960 934 930 1006 906 1040 Z" fill="url(#leafSage)"/>
+  <path d="M868 1040 C 806 850 706 646 540 432" fill="none" stroke="#F0E7D5" stroke-opacity="0.55" stroke-width="6" stroke-linecap="round"/>
+  <g fill="none" stroke="#F0E7D5" stroke-opacity="0.34" stroke-width="4" stroke-linecap="round">
+    <path d="M806 852 C 728 814 654 810 590 832"/>
+    <path d="M760 712 C 690 660 622 646 566 656"/>
+    <path d="M700 570 C 654 520 612 492 566 478"/>
+    <path d="M844 930 C 892 898 918 864 934 820"/>
+    <path d="M774 742 C 820 716 862 704 904 704"/>
+  </g>
+
+  <!-- left giant leaf -->
+  <path d="M-60 1036 C -30 770 82 524 334 356 C 478 446 468 688 358 886 C 292 1002 186 1040 -60 1036 Z" fill="url(#leafEmerald)"/>
+  <path d="M28 1010 C 110 774 210 560 336 362" fill="none" stroke="#D6EAD7" stroke-opacity="0.5" stroke-width="6" stroke-linecap="round"/>
+  <g fill="none" stroke="#D6EAD7" stroke-opacity="0.3" stroke-width="4" stroke-linecap="round">
+    <path d="M108 846 C 186 802 260 806 326 842"/>
+    <path d="M158 738 C 222 680 292 676 350 698"/>
+    <path d="M212 628 C 256 568 300 544 342 534"/>
+    <path d="M72 930 C 164 896 260 902 350 940"/>
+    <path d="M250 540 C 274 492 302 458 332 432"/>
+  </g>
+
+  <!-- small front leaves -->
+  <g>
+    <path d="M1110 1040 C 1052 876 1082 704 1206 592 C 1312 712 1312 890 1246 1040 Z" fill="url(#leafMint)"/>
+    <path d="M1172 1040 C 1150 878 1172 732 1208 594" fill="none" stroke="#0F2D23" stroke-opacity="0.45" stroke-width="5" stroke-linecap="round"/>
+    <path d="M1180 872 C 1222 846 1252 838 1282 842" fill="none" stroke="#0F2D23" stroke-opacity="0.3" stroke-width="4" stroke-linecap="round"/>
+    <path d="M1168 780 C 1128 752 1106 740 1084 738" fill="none" stroke="#0F2D23" stroke-opacity="0.3" stroke-width="4" stroke-linecap="round"/>
+
+    <path d="M420 1044 C 350 902 360 756 470 660 C 572 766 572 916 512 1044 Z" fill="#2F7259"/>
+    <path d="M472 1044 C 454 910 456 792 472 664" fill="none" stroke="#C8E0C9" stroke-opacity="0.4" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <!-- stems -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M652 1008 C 600 878 616 690 676 520 C 704 448 720 398 730 352" stroke="#7DAE92" stroke-width="15"/>
+    <path d="M704 1008 C 770 858 820 670 892 508 C 920 446 942 394 958 342" stroke="#5B9177" stroke-width="13"/>
+    <path d="M566 1008 C 520 888 492 760 458 612" stroke="#5B9177" stroke-width="12"/>
+  </g>
+
+  <!-- main blush flower -->
+  <g transform="translate(648 356)">
+    <g fill="url(#petalPink)">
+      <ellipse cx="0" cy="-104" rx="62" ry="112" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-104" rx="62" ry="112" transform="rotate(60)"/>
+      <ellipse cx="0" cy="-104" rx="62" ry="112" transform="rotate(120)"/>
+      <ellipse cx="0" cy="-104" rx="62" ry="112" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-104" rx="62" ry="112" transform="rotate(240)"/>
+      <ellipse cx="0" cy="-104" rx="62" ry="112" transform="rotate(300)"/>
+    </g>
+    <g fill="#F9D5C7" opacity="0.82">
+      <ellipse cx="0" cy="-82" rx="33" ry="76" transform="rotate(30)"/>
+      <ellipse cx="0" cy="-82" rx="33" ry="76" transform="rotate(90)"/>
+      <ellipse cx="0" cy="-82" rx="33" ry="76" transform="rotate(150)"/>
+      <ellipse cx="0" cy="-82" rx="33" ry="76" transform="rotate(210)"/>
+      <ellipse cx="0" cy="-82" rx="33" ry="76" transform="rotate(270)"/>
+      <ellipse cx="0" cy="-82" rx="33" ry="76" transform="rotate(330)"/>
+    </g>
+    <circle r="46" fill="#F6B94D"/>
+    <circle r="46" fill="none" stroke="#FFE2A1" stroke-opacity="0.7" stroke-width="3"/>
+    <circle r="20" fill="#D58E33"/>
+  </g>
+
+  <!-- rose flower -->
+  <g transform="translate(946 330) scale(0.82)">
+    <g fill="url(#petalRose)">
+      <ellipse cx="0" cy="-96" rx="62" ry="108" transform="rotate(0)"/>
+      <ellipse cx="0" cy="-96" rx="62" ry="108" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-96" rx="62" ry="108" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-96" rx="62" ry="108" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-96" rx="62" ry="108" transform="rotate(288)"/>
+    </g>
+    <g fill="#F0CDD3" opacity="0.72">
+      <ellipse cx="0" cy="-70" rx="30" ry="66" transform="rotate(36)"/>
+      <ellipse cx="0" cy="-70" rx="30" ry="66" transform="rotate(108)"/>
+      <ellipse cx="0" cy="-70" rx="30" ry="66" transform="rotate(180)"/>
+      <ellipse cx="0" cy="-70" rx="30" ry="66" transform="rotate(252)"/>
+      <ellipse cx="0" cy="-70" rx="30" ry="66" transform="rotate(324)"/>
+    </g>
+    <circle r="40" fill="#F1C56B"/>
+    <circle r="17" fill="#B36E3C"/>
+  </g>
+
+  <!-- ochre bud -->
+  <g transform="translate(452 594)">
+    <path d="M0 90 C -72 36 -62 -42 0 -86 C 62 -42 72 36 0 90 Z" fill="#D99A5B"/>
+    <path d="M0 -72 C -28 -22 -28 34 0 80 C 28 34 28 -22 0 -72 Z" fill="#F1C27C" opacity="0.8"/>
+    <path d="M-6 92 C -26 122 -56 128 -76 116" fill="none" stroke="#4F8468" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <!-- little floating petals -->
+  <g fill="#F0B7AE" opacity="0.8">
+    <ellipse cx="1170" cy="560" rx="16" ry="34" transform="rotate(32 1170 560)"/>
+    <ellipse cx="286" cy="510" rx="13" ry="28" transform="rotate(-38 286 510)"/>
+    <ellipse cx="790" cy="170" rx="12" ry="25" transform="rotate(58 790 170)"/>
+  </g>
+
+  <!-- foreground silhouettes -->
+  <path d="M0 980 C 120 920 250 904 390 936 C 530 968 640 1008 720 1000 L 0 1000 Z" fill="#071611" opacity="0.86"/>
+  <path d="M1020 1000 C 1140 926 1310 900 1470 926 C 1530 936 1580 954 1620 980 L1620 1000 Z" fill="#071611" opacity="0.86"/>
+
+  <rect width="1600" height="1000" filter="url(#grain)" opacity="0.11" style="mix-blend-mode: overlay"/>
+  <rect width="1600" height="1000" fill="none" stroke="#06110D" stroke-opacity="0.24" stroke-width="36"/>
+</svg>

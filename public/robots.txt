@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zagk.github.io/chroma-palette/sitemap.xml

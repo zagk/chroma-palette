@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#182A4A"/>
+      <stop offset="0.3" stop-color="#3D3D6E"/>
+      <stop offset="0.56" stop-color="#8F4F73"/>
+      <stop offset="0.76" stop-color="#DE7960"/>
+      <stop offset="1" stop-color="#F8C56F"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FFE9A8" stop-opacity="0.9"/>
+      <stop offset="0.42" stop-color="#FFB84D" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#FF8A4C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sun" cx="0.42" cy="0.38" r="0.65">
+      <stop offset="0" stop-color="#FFF7D6"/>
+      <stop offset="0.45" stop-color="#FFD166"/>
+      <stop offset="0.82" stop-color="#F9A03F"/>
+      <stop offset="1" stop-color="#EF7A42"/>
+    </radialGradient>
+    <linearGradient id="duneFar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#C5614D"/>
+      <stop offset="0.55" stop-color="#A34A4B"/>
+      <stop offset="1" stop-color="#6F3550"/>
+    </linearGradient>
+    <linearGradient id="duneMid" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#F1A55A"/>
+      <stop offset="0.45" stop-color="#D97A4A"/>
+      <stop offset="1" stop-color="#9A4339"/>
+    </linearGradient>
+    <linearGradient id="duneShadow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7A3731"/>
+      <stop offset="1" stop-color="#3E2024"/>
+    </linearGradient>
+    <linearGradient id="duneFront" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#F6BE6C"/>
+      <stop offset="0.35" stop-color="#E08C4E"/>
+      <stop offset="0.7" stop-color="#A94F3A"/>
+      <stop offset="1" stop-color="#54282A"/>
+    </linearGradient>
+    <linearGradient id="duneBottom" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3B1D21"/>
+      <stop offset="1" stop-color="#1B1016"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFE1A1" stop-opacity="0.05"/>
+      <stop offset="0.5" stop-color="#FFE1A1" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FFE1A1" stop-opacity="0.05"/>
+    </linearGradient>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+
+  <!-- high clouds -->
+  <g fill="#F4C6B0" opacity="0.34">
+    <rect x="140" y="220" width="430" height="24" rx="12"/>
+    <rect x="236" y="258" width="230" height="16" rx="8"/>
+    <rect x="1010" y="142" width="300" height="20" rx="10"/>
+    <rect x="1120" y="176" width="170" height="13" rx="6.5"/>
+    <rect x="640" y="320" width="200" height="14" rx="7" opacity="0.55"/>
+  </g>
+
+  <!-- sun -->
+  <circle cx="1040" cy="452" r="355" fill="url(#sunGlow)"/>
+  <circle cx="1040" cy="452" r="154" fill="url(#sun)"/>
+  <circle cx="1040" cy="452" r="154" fill="none" stroke="#FFF1C9" stroke-opacity="0.5" stroke-width="2"/>
+
+  <!-- distant birds -->
+  <g fill="none" stroke="#252440" stroke-width="5" stroke-linecap="round" opacity="0.7">
+    <path d="M340 386 q16 -14 32 0 q16 -14 32 0"/>
+    <path d="M430 430 q12 -10 24 0 q12 -10 24 0"/>
+    <path d="M1190 300 q11 -9 22 0 q11 -9 22 0"/>
+  </g>
+
+  <!-- far dunes -->
+  <path d="M0 598 C 170 556 300 548 470 588 C 640 628 760 616 900 592 C 1080 560 1240 560 1390 600 C 1480 624 1550 618 1600 596 L1600 1000 L0 1000 Z" fill="#8C4556" opacity="0.7"/>
+  <path d="M0 640 C 180 580 370 590 560 644 C 740 695 880 670 1050 630 C 1240 585 1430 596 1600 640 L1600 1000 L0 1000 Z" fill="url(#duneFar)"/>
+  <path d="M0 640 C 180 580 370 590 560 644 C 700 683 830 682 960 654 C 760 668 560 662 380 628 C 240 602 110 608 0 642 Z" fill="#F7B36D" opacity="0.55"/>
+
+  <!-- middle dunes -->
+  <path d="M0 716 C 190 650 380 660 590 716 C 800 772 1020 744 1220 692 C 1390 648 1510 658 1600 694 L1600 1000 L0 1000 Z" fill="url(#duneMid)"/>
+  <path d="M0 752 C 210 690 400 718 600 776 C 820 840 1060 798 1280 744 C 1420 710 1520 720 1600 748 L1600 1000 L0 1000 Z" fill="url(#duneShadow)" opacity="0.86"/>
+  <path d="M590 716 C 800 772 1020 744 1220 692 C 1290 676 1350 668 1408 670 C 1260 690 1030 762 830 770 C 730 774 650 752 590 716 Z" fill="url(#rim)"/>
+
+  <!-- foreground dune -->
+  <path d="M0 814 C 200 752 420 752 660 812 C 880 866 1100 860 1330 806 C 1440 780 1530 786 1600 804 L1600 1000 L0 1000 Z" fill="url(#duneFront)"/>
+  <path d="M0 882 C 250 830 470 858 690 906 C 900 950 1150 930 1380 878 C 1480 858 1550 862 1600 876 L1600 1000 L0 1000 Z" fill="url(#duneBottom)"/>
+  <path d="M660 812 C 880 866 1100 860 1330 806 C 1390 792 1442 786 1488 788 C 1390 812 1180 878 960 880 C 830 880 730 850 660 812 Z" fill="#FFD27D" opacity="0.55"/>
+  <path d="M0 814 C 200 752 420 752 660 812 C 540 786 380 780 240 802 C 140 818 62 832 0 848 Z" fill="#FFE0A0" opacity="0.42"/>
+
+  <!-- wind ripples -->
+  <g fill="none" stroke="#FFE1A6" stroke-linecap="round" opacity="0.3">
+    <path d="M180 870 C 280 850 380 854 470 872" stroke-width="4"/>
+    <path d="M1160 882 C 1260 858 1370 856 1460 870" stroke-width="4"/>
+    <path d="M690 832 C 800 860 920 862 1040 840" stroke-width="3"/>
+    <path d="M900 926 C 990 910 1080 910 1170 922" stroke-width="3"/>
+  </g>
+
+  <!-- foreground silhouette ridge -->
+  <path d="M0 956 C 190 922 340 934 500 966 C 660 998 820 986 960 966 C 1130 942 1290 940 1430 962 C 1510 974 1560 972 1600 962 L1600 1000 L0 1000 Z" fill="#160D13" opacity="0.82"/>
+
+  <!-- travelling figure for scale -->
+  <g fill="#1B1118" opacity="0.78">
+    <circle cx="356" cy="848" r="11"/>
+    <path d="M346 862 q10 -8 20 0 l6 34 -8 4 -4 -22 -2 36 -8 0 -1 -28 -6 20 -8 -3 z"/>
+  </g>
+
+  <rect width="1600" height="1000" filter="url(#grain)" opacity="0.1" style="mix-blend-mode: overlay"/>
+  <rect width="1600" height="1000" fill="none" stroke="#08060C" stroke-opacity="0.2" stroke-width="36"/>
+</svg>

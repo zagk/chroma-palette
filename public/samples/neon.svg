@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#060210"/>
+      <stop offset="0.34" stop-color="#140737"/>
+      <stop offset="0.62" stop-color="#32105E"/>
+      <stop offset="0.82" stop-color="#6A1B74"/>
+      <stop offset="1" stop-color="#1C0A3C"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE45E"/>
+      <stop offset="0.4" stop-color="#FF9A3D"/>
+      <stop offset="0.76" stop-color="#FF3EA5"/>
+      <stop offset="1" stop-color="#C81E8C"/>
+    </linearGradient>
+    <radialGradient id="sunGlow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FF5CB8" stop-opacity="0.55"/>
+      <stop offset="0.55" stop-color="#8A2BE2" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#8A2BE2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#180B3A"/>
+      <stop offset="0.5" stop-color="#10072A"/>
+      <stop offset="1" stop-color="#070312"/>
+    </linearGradient>
+    <linearGradient id="sidewalk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2D1057"/>
+      <stop offset="1" stop-color="#0A041B"/>
+    </linearGradient>
+    <linearGradient id="bldgA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#25104A"/>
+      <stop offset="1" stop-color="#0B0520"/>
+    </linearGradient>
+    <linearGradient id="bldgB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#180A36"/>
+      <stop offset="1" stop-color="#080316"/>
+    </linearGradient>
+    <linearGradient id="cyanReflect" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#00E5FF" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#00E5FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pinkReflect" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF3EA5" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#FF3EA5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="yellowReflect" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FEE440" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#FEE440" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="neonGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="11" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="grain" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <mask id="sunStripes">
+      <rect x="760" y="80" width="680" height="560" fill="#fff"/>
+      <rect x="760" y="330" width="680" height="13" fill="#000"/>
+      <rect x="760" y="366" width="680" height="18" fill="#000"/>
+      <rect x="760" y="410" width="680" height="24" fill="#000"/>
+      <rect x="760" y="462" width="680" height="30" fill="#000"/>
+      <rect x="760" y="522" width="680" height="38" fill="#000"/>
+    </mask>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#sky)"/>
+
+  <!-- stars -->
+  <g fill="#E9DDFF">
+    <circle cx="134" cy="120" r="2.6" opacity="0.8"/>
+    <circle cx="286" cy="80" r="2" opacity="0.6"/>
+    <circle cx="430" cy="176" r="2.4" opacity="0.75"/>
+    <circle cx="560" cy="102" r="1.8" opacity="0.5"/>
+    <circle cx="686" cy="62" r="2.2" opacity="0.7"/>
+    <circle cx="770" cy="150" r="2" opacity="0.6"/>
+    <circle cx="1310" cy="96" r="2.2" opacity="0.65"/>
+    <circle cx="1420" cy="164" r="2.8" opacity="0.8"/>
+    <circle cx="1520" cy="86" r="1.8" opacity="0.5"/>
+    <circle cx="236" cy="242" r="1.6" opacity="0.5"/>
+    <circle cx="612" cy="232" r="1.6" opacity="0.5"/>
+  </g>
+
+  <!-- retro sun -->
+  <circle cx="1050" cy="380" r="430" fill="url(#sunGlow)"/>
+  <g mask="url(#sunStripes)">
+    <circle cx="1050" cy="380" r="236" fill="url(#sun)"/>
+  </g>
+  <circle cx="1050" cy="380" r="236" fill="none" stroke="#FFB8E2" stroke-opacity="0.5" stroke-width="3"/>
+
+  <!-- distant skyline -->
+  <g fill="#1A0B3A" opacity="0.9">
+    <rect x="560" y="500" width="52" height="116"/>
+    <rect x="628" y="464" width="42" height="152"/>
+    <rect x="682" y="520" width="64" height="96"/>
+    <rect x="760" y="478" width="38" height="138"/>
+    <rect x="1290" y="488" width="56" height="128"/>
+    <rect x="1362" y="518" width="48" height="98"/>
+    <rect x="704" y="548" width="30" height="68"/>
+    <rect x="1232" y="534" width="36" height="82"/>
+  </g>
+
+  <!-- city left -->
+  <g>
+    <rect x="-20" y="298" width="164" height="330" fill="url(#bldgB)"/>
+    <rect x="122" y="372" width="134" height="256" fill="url(#bldgA)"/>
+    <rect x="236" y="250" width="164" height="378" fill="url(#bldgB)"/>
+    <rect x="380" y="344" width="118" height="284" fill="url(#bldgA)"/>
+    <rect x="476" y="430" width="120" height="198" fill="url(#bldgB)"/>
+    <rect x="212" y="224" width="10" height="30" fill="#25104A"/>
+    <rect x="270" y="210" width="6" height="44" fill="#25104A"/>
+  </g>
+
+  <!-- city right -->
+  <g>
+    <rect x="1284" y="386" width="128" height="242" fill="url(#bldgB)"/>
+    <rect x="1392" y="280" width="162" height="348" fill="url(#bldgA)"/>
+    <rect x="1528" y="354" width="104" height="274" fill="url(#bldgB)"/>
+    <rect x="1430" y="252" width="8" height="34" fill="#25104A"/>
+    <rect x="1488" y="236" width="6" height="50" fill="#25104A"/>
+  </g>
+
+  <!-- windows -->
+  <g fill="#00E5FF" opacity="0.85">
+    <rect x="16" y="336" width="20" height="10"/>
+    <rect x="54" y="336" width="20" height="10"/>
+    <rect x="92" y="368" width="20" height="10"/>
+    <rect x="54" y="402" width="20" height="10"/>
+    <rect x="92" y="436" width="20" height="10"/>
+    <rect x="16" y="470" width="20" height="10"/>
+    <rect x="256" y="286" width="22" height="11"/>
+    <rect x="300" y="320" width="22" height="11"/>
+    <rect x="344" y="286" width="22" height="11"/>
+    <rect x="300" y="388" width="22" height="11"/>
+    <rect x="256" y="456" width="22" height="11"/>
+    <rect x="148" y="410" width="20" height="10"/>
+    <rect x="186" y="444" width="20" height="10"/>
+  </g>
+  <g fill="#FF3EA5" opacity="0.9">
+    <rect x="54" y="470" width="20" height="10"/>
+    <rect x="16" y="536" width="20" height="10"/>
+    <rect x="92" y="502" width="20" height="10"/>
+    <rect x="256" y="354" width="22" height="11"/>
+    <rect x="344" y="422" width="22" height="11"/>
+    <rect x="300" y="524" width="22" height="11"/>
+    <rect x="132" y="480" width="20" height="10"/>
+    <rect x="404" y="394" width="20" height="10"/>
+    <rect x="446" y="460" width="20" height="10"/>
+    <rect x="404" y="526" width="20" height="10"/>
+  </g>
+  <g fill="#FEE440" opacity="0.9">
+    <rect x="92" y="300" width="20" height="10"/>
+    <rect x="186" y="410" width="20" height="10"/>
+    <rect x="344" y="354" width="22" height="11"/>
+    <rect x="256" y="524" width="22" height="11"/>
+    <rect x="498" y="474" width="20" height="10"/>
+    <rect x="540" y="540" width="20" height="10"/>
+    <rect x="1312" y="422" width="20" height="10"/>
+    <rect x="1354" y="468" width="20" height="10"/>
+    <rect x="1432" y="318" width="22" height="11"/>
+    <rect x="1494" y="352" width="22" height="11"/>
+    <rect x="1432" y="452" width="22" height="11"/>
+    <rect x="1560" y="410" width="20" height="10"/>
+  </g>
+  <g fill="#00E5FF" opacity="0.85">
+    <rect x="1312" y="486" width="20" height="10"/>
+    <rect x="1354" y="540" width="20" height="10"/>
+    <rect x="1432" y="386" width="22" height="11"/>
+    <rect x="1494" y="498" width="22" height="11"/>
+    <rect x="1432" y="562" width="22" height="11"/>
+    <rect x="1560" y="480" width="20" height="10"/>
+    <rect x="1560" y="550" width="20" height="10"/>
+  </g>
+  <g fill="#FF3EA5" opacity="0.9">
+    <rect x="1494" y="424" width="22" height="11"/>
+    <rect x="1432" y="250" width="22" height="40" opacity="0.35"/>
+    <rect x="1560" y="560" width="20" height="10"/>
+    <rect x="1312" y="360" width="20" height="10"/>
+    <rect x="1354" y="402" width="20" height="10"/>
+  </g>
+
+  <!-- neon signs -->
+  <g filter="url(#neonGlow)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="236" y="452" width="120" height="50" rx="12" stroke="#00E5FF" stroke-width="6"/>
+    <path d="M258 478 h20 l8 -16 l10 28 l10 -12 h28" stroke="#00E5FF" stroke-width="6"/>
+    <rect x="1424" y="286" width="96" height="44" rx="10" stroke="#FEE440" stroke-width="6"/>
+    <path d="M1446 308 h52 M1462 296 v24 M1484 296 v24" stroke="#FEE440" stroke-width="6"/>
+    <path d="M116 336 v-86 M116 300 q34 -36 58 0 q-22 26 -58 0 q-30 -34 -58 -2" stroke="#FF3EA5" stroke-width="7"/>
+    <path d="M1392 420 q52 -58 104 0" stroke="#FF3EA5" stroke-width="7"/>
+    <path d="M476 520 h96 l-12 44 h-72 z" stroke="#FF3EA5" stroke-width="6"/>
+    <path d="M500 552 h48" stroke="#FEE440" stroke-width="6"/>
+  </g>
+
+  <!-- vertical neon tubes -->
+  <g filter="url(#neonGlow)" stroke-linecap="round">
+    <path d="M404 330 V512" stroke="#00E5FF" stroke-width="6"/>
+    <path d="M1296 420 V556" stroke="#FF3EA5" stroke-width="6"/>
+    <path d="M1568 336 V470" stroke="#00E5FF" stroke-width="6"/>
+    <path d="M150 386 V520" stroke="#FEE440" stroke-width="6"/>
+  </g>
+
+  <!-- horizon glow -->
+  <rect x="0" y="596" width="1600" height="26" fill="#8A2BE2" opacity="0.35" filter="url(#softGlow)"/>
+
+  <!-- ground -->
+  <rect x="0" y="610" width="1600" height="390" fill="#0B0520"/>
+  <rect x="0" y="610" width="1600" height="390" fill="url(#sidewalk)" opacity="0.55"/>
+
+  <!-- road -->
+  <path d="M900 610 L1080 610 L1690 1000 L160 1000 Z" fill="url(#road)"/>
+  <path d="M900 610 L1080 610 L1690 1000 L160 1000 Z" fill="none" stroke="#FF3EA5" stroke-width="4" opacity="0.55"/>
+
+  <!-- road reflections -->
+  <g style="mix-blend-mode: screen">
+    <path d="M996 616 L1060 616 L1100 1000 L880 1000 Z" fill="url(#pinkReflect)" opacity="0.55"/>
+    <path d="M910 610 L952 610 L560 1000 L280 1000 Z" fill="url(#cyanReflect)" opacity="0.5"/>
+    <path d="M1048 610 L1090 610 L1350 1000 L1120 1000 Z" fill="url(#yellowReflect)" opacity="0.42"/>
+  </g>
+
+  <!-- perspective grid lines on sidewalks -->
+  <g stroke="#C13BFF" stroke-width="2.5" opacity="0.42">
+    <path d="M900 610 L0 760"/>
+    <path d="M930 610 L0 880"/>
+    <path d="M960 610 L0 1000"/>
+    <path d="M1080 610 L1600 760"/>
+    <path d="M1050 610 L1600 880"/>
+    <path d="M1020 610 L1600 1000"/>
+  </g>
+  <g stroke="#C13BFF" stroke-width="2.5" opacity="0.35">
+    <path d="M0 660 H1600"/>
+    <path d="M0 700 H1600"/>
+    <path d="M0 754 H1600"/>
+    <path d="M0 826 H1600"/>
+    <path d="M0 920 H1600"/>
+  </g>
+
+  <!-- lane markings -->
+  <g fill="#FEE440" filter="url(#neonGlow)">
+    <path d="M974 626 h32 l4 26 h-40 z"/>
+    <path d="M960 686 h60 l8 40 h-76 z"/>
+    <path d="M942 772 h96 l12 58 h-120 z"/>
+    <path d="M914 900 h152 l18 84 h-188 z"/>
+  </g>
+
+  <!-- glowing horizon line -->
+  <path d="M0 610 H1600" stroke="#FF5FCF" stroke-width="5" opacity="0.75" filter="url(#neonGlow)"/>
+
+  <!-- floating particles -->
+  <g fill="#FF7AD9" filter="url(#neonGlow)">
+    <circle cx="724" cy="520" r="4" fill="#00E5FF"/>
+    <circle cx="1236" cy="330" r="4" fill="#FEE440"/>
+    <circle cx="560" cy="360" r="3.5" fill="#FF3EA5"/>
+    <circle cx="1180" cy="542" r="3.5" fill="#FF3EA5"/>
+    <circle cx="704" cy="420" r="3" fill="#FEE440"/>
+    <circle cx="1324" cy="256" r="3" fill="#00E5FF"/>
+  </g>
+
+  <rect width="1600" height="1000" filter="url(#grain)" opacity="0.11" style="mix-blend-mode: overlay"/>
+  <rect width="1600" height="1000" fill="none" stroke="#030109" stroke-opacity="0.3" stroke-width="36"/>
+</svg>
